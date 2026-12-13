@@ -68,6 +68,8 @@ jobs:
         uses: actions/deploy-pages@v4
 
   notify:
+    # Keep the dashboard running, but stop sending QQ email updates.
+    if: ${{ false }}
     needs: deploy-pages
     runs-on: ubuntu-latest
     permissions:
